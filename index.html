@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="studiu_n2_stylesheet.css">
+    <title>Studiu_2_By_Elvis</title>
+    
+  </head>
+
+
+  <div class="right_menu">
+    <div class="sticky_container">
+      <div class="top_rm">
+      <h1>Shopping Cart</h1>
+    <div class="close_cart"></div>
+    </div>
+    <div class="cards_area_rm" id="ca_rn">
+      <!-- <div class="card_rm">
+        <img src="https://www.sahalesnacks.com/cdn/shop/files/sah-000560_valdosta-pecans-4oz_1_3ce0c320-5621-4e23-8860-4da103d32b13.png?v=1706810268&width=1080" alt="">
+        <div class="r_info">
+          <div class="two_info">
+            <div class="name_and_provider">
+            <h2>Veggie Bowl Deluxe</h2>
+            <p>by <span>Green Eats</span></p>
+          </div>
+          <h4>12.49</h4>
+          </div>
+          <div class="three_amount">
+            <div id="plus">+</div>
+            <div id="amount">0</div>
+            <div id="minus">-</div>
+          </div>
+        </div>
+      </div> -->
+     
+      
+    </div>
+    <div class="bottom_rm">
+      <div class="results_cart">
+      <h2>No. of items: <span id="nr_items_cart">0</span></h2>
+      <h3>Total Price: <span id="total_price_cart">$0</span></h3>
+    </div>
+      <button id="chk_bttn">Checkout</button>
+    </div>
+  </div>
+  </div>
+
+  <body>
+
+    
+
+
+    <section class="main_grid_container">
+        <div class="nav_wrapper">
+            <div class="moving">
+            <p>Largest Snack Catalogue!</p>
+            <p>Approved By Snacking Experts!</p>
+            <p>Fullfil Your Cravings!</p>
+            <p>Deliciousness and Flavor!</p>
+            <p>Greatest Deals!</p>
+            <p>Fast Delivery!</p>
+            </div>
+        <nav>
+            <div class="logo_and_menu">
+                <h1 id="logo">Snackshop</h1>
+                <ul class="nav_menu">
+                  <li>Home</li>
+                  <li>Snack</li>
+                  <li>Sprite</li>
+                </ul>
+              </div>
+              <div class="search_and_buttons_wrapper">
+            <div class="search_wrapper">
+                <input type="text" id="search_input" placeholder="Search products by name" />
+            </div>
+            <div class="cart_and_wishlist" id="cart_button" title="Cart">
+              <div class="fav_count" id="fav_count_cart">0</div>
+
+            </div>
+            <div class="cart_and_wishlist" id="wishlist_button" title="Wishlist">
+              <div class="fav_count">0</div>
+
+            </div>
+            <div class="cart_and_wishlist" id="theme_button" title="Theme"></div>
+            </div>
+        </nav>
+        </div>
+
+        
+        <!-- <div class="image_carousel">
+          <img src="">
+        </div> -->
+        
+         
+      <header>
+        <div class="header_wrapper">
+          <div class="logo_and_menu">
+            <h1 id="logo">Home</h1>
+            <ul class="nav_menu">
+              <li>Explore Our Catalogue</li>
+            </ul>
+          </div>
+          <div class="pinned_products">
+            <div class="pin">
+              <div class="close_pin"></div>
+              <p class="pin_title">Cabbage</p>
+            </div>
+            <div class="pin">
+              <div class="close_pin"></div>
+              <p class="pin_title">Cabbage</p>
+            </div>
+            <div class="pin">
+              <div class="close_pin"></div>
+              <p class="pin_title">Cabbage</p>
+            </div>
+            <div class="pin">
+              <div class="close_pin"></div>
+              <p class="pin_title">Cabbage</p>
+            </div>
+            <div class="pin">
+              <div class="close_pin"></div>
+              <p class="pin_title">Cabbage</p>
+            </div>
+          </div>
+          
+        </div>
+      </header>
+      <div class="checkout_container">
+        <div class="checkout-header">
+          <div class="ch-first_row">
+          <h2>Checkout</h2>
+          <div class="results_cart_checkout">
+            <h2>No. of items: <span id="nr_items_cart_checkout">0</span></h2>
+            <h3>Total Price: <span id="total_price_cart_checkout">$0</span></h3>
+          </div>
+          <button id="back-to-shop" class="btn-secondary">Back to Shop</button>
+          </div>
+          
+        </div>
+        <div class="checkout-content">
+          <div class="checkout-form">
+            <h3>Shipping Information</h3>
+            <form id="shipping-form">
+              <div class="form-group">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" placeholder="Elvis Babara"  required="" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="elvisbabara@mail.best" required="" />
+              </div>
+              <div class="form-group">
+                <label for="address">Address</label>
+                <input type="text" id="address" required="" />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="city">City</label>
+                  <input type="text" id="city" required="" />
+                </div>
+                <div class="form-group">
+                  <label for="zip">ZIP Code</label>
+                  <input type="text" id="zip" required="" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="country">Country</label>
+                <select id="country" required="">
+                  <option value="">Select Country</option>
+                  <option value="us">Romania</option>
+                  <option value="ca">Spain</option>
+                  <option value="uk">Hungary</option>
+                  <option value="au">Russia</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" required="" />
+              </div>
+            <!-- </form> -->
+  
+            <h3>Payment Information</h3>
+            <!-- <form id="payment-form"> -->
+              <div class="form-group">
+                <label for="card-number">Card Number</label>
+                <input
+                  type="text"
+                  id="card-number"
+                  placeholder="XXXX XXXX XXXX XXXX"
+                  required=""
+                />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="expiry">Expiration Date</label>
+                  <input
+                    type="text"
+                    id="expiry"
+                    placeholder="MM/YY"
+                    required=""
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="cvv">CVV</label>
+                  <input type="text" id="cvv" placeholder="XXX" required="" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="card-name">Name on Card</label>
+                <input type="text" id="card-name" required="" />
+              </div>
+              <button id="place-order">Place Order</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <aside>
+        <div class="aside_for_sticky">
+          <div class="category_wrapper collapsed">
+            <h1 class="aside_title" id="ctg_title">Category</h1>
+            <div class="category_list_items_wrapper">
+              <div class="category_list_item" data-category="snack">
+                <div class="cli_name_and_icon">
+                  <div class="cli_icon" id="cli_i1"></div>
+                  <h4 class="cli_name">snack</h4>
+                </div>
+                <p class="cli_count_indicator">13</p>
+              </div>
+              <div class="category_list_item" data-category="dessert">
+                <div class="cli_name_and_icon">
+                  <div class="cli_icon" id="cli_i2"></div>
+                  <h4 class="cli_name">dessert</h4>
+                </div>
+                <div class="cli_count">
+                  <p class="cli_count_indicator">9</p>
+                </div>
+              </div>
+              <div class="category_list_item" data-category="japanese">
+                <div class="cli_name_and_icon">
+                  <div class="cli_icon" id="cli_i3"></div>
+                  <h4 class="cli_name">japanese</h4>
+                </div>
+                <div class="cli_count">
+                  <p class="cli_count_indicator">2</p>
+                </div>
+              </div>
+              <div class="category_list_item" data-category="healthy">
+                <div class="cli_name_and_icon">
+                  <div class="cli_icon" id="cli_i4"></div>
+                  <h4 class="cli_name">healthy</h4>
+                </div>
+                <div class="cli_count">
+                  <p class="cli_count_indicator">3</p>
+                </div>
+              </div>
+              <div class="category_list_item" data-category="fried">
+                <div class="cli_name_and_icon">
+                  <div class="cli_icon" id="cli_i5"></div>
+                  <h4 class="cli_name">fried</h4>
+                </div>
+                <div class="cli_count">
+                  <p class="cli_count_indicator">3</p>
+                </div>
+              </div>
+            </div>
+            <div class="reset_category" id="r_t_d_cat">Restore to Default</div>
+
+          </div>
+          <div class="fill_by_price_wrapper">
+            <h1 class="aside_title" id="fbp_title">Filter by price</h1>
+            <div class="selector">
+              <label>
+                <div class="slider">
+                  <p id="min-price-label">0</p>
+                  <input
+                    type="range"
+                    id="min-price"
+                    min="0"
+                    max="20"
+                    step="0.5"
+                    value="0"
+                  />
+                  <p id="max-price-label">1000</p>
+                  <!-- <br /> -->
+                </div>
+                <button id="apply-price-filter">Apply</button>
+              </label>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <main>
+        <div class="main_content">
+          <div class="upper_dashboard">
+            <p class="items_found">We found <span></span> items for you!</p>
+            <div class="show_and_sort">
+              <div class="common_ss" id="show">
+                         <!-- Dropdown for Show -->
+<ul class="dropdown" id="show_dropdown" style="display: none;">
+    <li data-count="10">10</li>
+    <li data-count="20">20</li>
+    <li data-count="50">50</li>
+  </ul>
+                <div class="show_icon" id="si_1"></div>
+                <p class="naming_show_sort">
+                  Show: <span id="span_count">20</span>
+                </p>
+                <div class="ss_dropdown_icon"></div>
+              </div>
+              <div class="common_ss" id="sort">
+       
+  
+  <!-- Dropdown for Sort -->
+  <ul class="dropdown" id="sort_dropdown" style="display: none;">
+    <li data-sort="default">Default</li>
+    <li data-sort="asc">Cheap</li>
+    <li data-sort="desc">Expensive</li>
+  </ul>
+  
+                <div class="show_icon" id="si_2"></div>
+                <p class="naming_show_sort">
+                  Sort by: <span id="span_type">Featured</span>
+                </p>
+                <div class="ss_dropdown_icon"></div>
+              </div>
+            </div>
+          </div>
+          <div class="grid_wrapper_card_area">
+            
+            <div class="card" id="test-card">
+              <div class="modal_grid_container">
+                <div class="modal_wrapper">
+                  <div class="modal_header">
+                    <h4>Product Name</h4>
+                    <div class="close_menu"></div>
+                  </div>
+                  <div class="modal_body">
+                    <img src="" alt="" />
+                    <div class="product_info">
+                      <p class="price">199$</p>
+                      <p class="author">BestFoods</p>
+                      <p class="category">Snacks</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="card_image_wrapper">
+                <img
+                  src="https://cdn.informaconnect.com/platform/files/public/cspdn/main/articles/sahale-raspberry-crumble.jpg"
+                  alt=""
+                  class="card_image"
+                />
+              </div>
+              <p class="card_product_category">Snack</p>
+              <h1 class="card_product_title">Seed of Change Quinoe</h1>
+              <div class="card_product_rating">
+                <div class="star_icon"></div>
+                <p class="rating_value">12</p>
+              </div>
+              <p class="card_product_author">
+                By <span id="cpa_id">NestFood</span>
+              </p>
+              <div class="card_product_price_and_add_to_cart_wrapper">
+                <div class="prices_wrapper">
+                  <h2 class="card_product_price">$28.85</h2>
+                  <h4 class="card_product_old_price">$32.8</h4>
+                </div>
+                <div class="add_to_cart_button">
+                  <div class="cart_icon"></div>
+                  <p>Add</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="navigation_products">
+            <ul class="pagination">
+                <li class="pagination_item" id="previous"><span>&#60</span> Previous</li>
+                <li class="pagination_item" id="first">1</li>
+                <li class="pagination_item" id="second">2</li>
+                <li class="pagination_item" id="third">3</li>
+                <li class="pagination_item" id="fourth">4</li>
+                <li class="pagination_item" id="fifth">5</li>
+                <li class="pagination_item" id="next">Next<span> &#62</span></li>
+            </ul>
+        </div>
+        </div>
+       
+      </main>
+      <!-- <div class="i_caro">
+        <img src="https://andys.md/public/slider/2988268021cf838c28e9093ea5e33613.jpg">
+     </div> -->
+      <footer>
+        <div class="footer_wrapper">
+          <div class="stn_container">
+            <h1>Subscribe to our newsletter</h1>
+            <p>Stay tuned with our latest offers !</p>
+            <div class="stn_field">
+              <input type="email" placeholder="Your best email" />
+              <button>Subscribe</button>
+            </div>
+          </div>
+        </div>
+        <div class="eof"><p>Chisinau 2025 / Made By Babara Elvis / W-2231</p></div>
+      </footer>
+      
+    </section>
+
+    <!-- //JAVASCRIPT -->
+    <script src="studiu_n2_script.js"></script>
+
+
+  </body>
+</html>
